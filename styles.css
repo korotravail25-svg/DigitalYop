@@ -342,6 +342,14 @@ p{text-wrap:pretty}
 .cta-band h2{font-size:clamp(1.75rem,4vw,2.75rem);letter-spacing:-.03em;max-width:22ch}
 .cta-band h2 em{font-style:normal;color:var(--gold)}
 .cta-band p{color:var(--on-ink-muted);margin-top:12px;max-width:48ch}
+.blog-grid{display:grid;gap:20px}
+@media(min-width:760px){.blog-grid{grid-template-columns:repeat(2,1fr)}}
+.article-body{max-width:68ch;display:grid;gap:18px;font-size:1.0625rem;color:var(--muted)}
+.article-body h2{font-size:clamp(1.5rem,3vw,2rem);letter-spacing:-.02em;color:var(--text);margin-top:14px}
+.article-body a{color:var(--wa);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.article-body ul{display:grid;gap:10px}
+.article-body li{display:flex;gap:12px;align-items:flex-start}
+.article-body li::before{content:'';flex-shrink:0;width:8px;height:8px;margin-top:.6em;border-radius:50%;background:var(--gold-ink)}
 
 .checks.two{grid-template-columns:1fr}
 @media(min-width:820px){.checks.two{grid-template-columns:repeat(2,1fr)}}

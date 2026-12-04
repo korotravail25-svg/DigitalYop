@@ -350,6 +350,11 @@ p{text-wrap:pretty}
 .article-body ul{display:grid;gap:10px}
 .article-body li{display:flex;gap:12px;align-items:flex-start}
 .article-body li::before{content:'';flex-shrink:0;width:8px;height:8px;margin-top:.6em;border-radius:50%;background:var(--gold-ink)}
+.share{display:grid;gap:16px;padding-block:clamp(32px,5vw,48px);border-top:1px solid var(--line)}
+.share-title{font-weight:700;color:var(--text)}
+.share-list{display:flex;flex-wrap:wrap;gap:12px;list-style:none}
+.share-btn{color:var(--text);border-color:var(--line);background:var(--white);cursor:pointer}
+.share-note{min-height:1.25em;font-size:.875rem;color:var(--muted)}
 
 .checks.two{grid-template-columns:1fr}
 @media(min-width:820px){.checks.two{grid-template-columns:repeat(2,1fr)}}

@@ -74,6 +74,7 @@ p{text-wrap:pretty}
 @media(min-width:960px){.hero-grid{grid-template-columns:1.15fr .85fr;gap:72px}}
 .pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 12px;border:1px solid var(--line-ink);border-radius:999px;font-size:.8125rem;font-weight:600;color:var(--on-ink);background:rgba(244,241,232,.04);margin-bottom:28px}
 .pill .i{color:var(--gold);width:1.1em;height:1.1em}
+.post-date{margin:-12px 0 24px;font-size:.875rem;font-weight:600;color:var(--on-ink-muted)}
 .hero h1{font-size:clamp(2.5rem,9vw,4.25rem);letter-spacing:-.035em;line-height:1.02;margin-bottom:26px}
 @media(min-width:960px){.hero h1{font-size:clamp(3rem,4.9vw,4.25rem)}}
 .hero h1 em{font-style:normal;color:var(--gold);white-space:nowrap}
